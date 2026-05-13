@@ -1,0 +1,27 @@
+<!-- Hero / Product Label Image -->
+<img
+  class="product-main-img floating-img"
+  src="images/baliyan-label.jpeg"
+  alt="Baliyan Dairy A2 Desi Cow Bilona Ghee Label"
+/>
+
+<!-- About Section Jar Image -->
+<img
+  class="product-main-img"
+  src="images/baliyan-jar.jpeg"
+  alt="Baliyan Dairy A2 Desi Cow Bilona Ghee Jar"
+/>
+
+<!-- Product Showcase Label Image -->
+<img
+  class="product-main-img"
+  src="images/baliyan-label.jpeg"
+  alt="Baliyan Dairy Ghee Product Label"
+/>
+
+<!-- Why Choose Us Packaging Image -->
+<img
+  class="product-main-img"
+  src="images/baliyan-label.jpeg"
+  alt="Baliyan Dairy Packaging"
+/>
